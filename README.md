@@ -155,13 +155,14 @@ Last full run on a fresh clone (Windows 11, Node 24):
 
 | Check | Result |
 |---|---|
-| Jest | 70 suites, 1,298 tests passed |
-| Coverage | 95.1% statements, 89.5% branches, 97.0% functions, 98.0% lines |
+| Jest | 70 suites, 1,299 tests passed |
+| Coverage | 95.0% statements, 89.5% branches, 96.8% functions, 98.0% lines |
 | TypeScript, ESLint | no errors, no warnings |
 | `expo-doctor`, `expo install --check` | all checks passed |
-| Data and licence validation | 6 of 6 checks passed |
+| Data and licence validation | 6 of 6 checks passed, rebuilt from the archived raw sources |
 | `expo export` | iOS, Android and web bundles build |
-| End-to-end (Chrome, 320 to 430 px wide) | languages, learning cards, gameplay, hints, exploratory flows and a contrast audit of 31 screens |
+| End-to-end (Chrome, 320 to 430 px wide) | 264 checks in languages, learning cards, gameplay, hints and exploratory flows, plus a contrast audit of 31 screens |
+| Live web demo (Chrome, HTTPS) | 35 flows at 11 window sizes from 320 × 568 to 1920 × 1080 |
 
 The end-to-end suites run against the web build. The app has not yet been tested as a store build.
 
