@@ -1,0 +1,11 @@
+# Reviewed: the English Wiktionary meaning that belongs to a Turkish word's main
+# definition, when the automatic match misses it. Format: word | meaning exactly as in the source.
+# "~" keeps the equivalents but aligns none with the main definition.
+# "-" means no equivalent: the only ones in the sources are wrong for the word.
+# Only meanings that exist in the source can be named (the build fails otherwise).
+namlu | barrel (part of a gun)
+haçlı | -
+kömür | coal
+lama | ~
+dağınık | ~
+ilim | -

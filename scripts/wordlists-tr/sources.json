@@ -1,0 +1,104 @@
+{
+  "wordlistVersion": "tr-2",
+  "scheduleVersion": "tr-daily-1",
+  "scheduleSeed": "kelmino-tr-daily-1",
+  "scheduleStart": 350,
+  "rules": {
+    "lengths": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "alphabet": "abcçdefgğhıijklmnoöprsştuüvyz (29 letters, NFC); upper case by Turkish rules (i→İ, ı→I)",
+    "answerMinZipf": 3,
+    "dailyMinZipf": 3.3,
+    "dailyLength": 5,
+    "nameMinZipf": 4.4,
+    "answers": "Turkish Wiktionary noun/adjective/adverb lemma with a plain glossed sense, also a hunspell-tr word, with a wordfreq Zipf frequency >= answerMinZipf; no sensitive sense, not on the offensive or reviewed deny lists; and confirmed by a second witness, English Wiktionary's Turkish entry: it must have an ordinary sense there (not only an inflected form such as a plural or participle, not only dialectal, rare, misspelt, nonstandard or pejorative senses; a word marked only archaic or obsolete needs Zipf >= datedMinZipf), or, when English Wiktionary has no entry, an English translation in Vikisözlük without a capitalised (proper-noun) homograph, or be a derivative (-lı, -sız, -lık, -cı, -sel, -ca) of a word that passes. Words already in the published daily schedule are never removed; any that fail a later rule are listed in the manifest (scheduleFlagged).",
+    "accepted": "hunspell-tr form (or bare stem) that Turkish Wiktionary (lemma or inflection-table form) or wordfreq also lists; plus every answer; offensive words removed (LDNOOBW read one entry per line; bases of 4+ letters also block words starting with them, except reviewed guess-allow stems); proper nouns removed (spellings Turkish Wiktionary has only capitalised, e.g. Ankara, Ahmet, Türkçe)",
+    "circumflex": "Words spelled with â, î or û are left out, never flattened (kâr is not kar, hâlâ is not hala)",
+    "datedMinZipf": 3.6
+  },
+  "sources": [
+    {
+      "id": "wiktionary-tr",
+      "name": "Turkish Wiktionary (Vikisözlük), extracted by wiktextract / kaikki.org",
+      "version": "trwiktionary dump 2026-10-01, extracted 2026-10-30",
+      "url": "https://kaikki.org/dictionary/downloads/tr/tr-extract.jsonl.gz",
+      "file": "tr-extract.jsonl.gz",
+      "sha256": "09bc9e87b010dcee5e22c48ae1f8379cef3e4fefaefbb7c8e5453b8c0ea88f6d",
+      "homepage": "https://tr.wiktionary.org/",
+      "license": "CC BY-SA 4.0 (Wiktionary text is dual-licensed CC BY-SA 4.0 and GFDL; used here under CC BY-SA 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Answer lemmas (part of speech, proper-noun, abbreviation and usage metadata) and confirmation of accepted forms"
+    },
+    {
+      "id": "hunspell-tr",
+      "name": "hunspell-tr (Turkish Data Depository / tdd-ai)",
+      "version": "commit 7302eca5f3652fe7ae3d3ec06c44697c97342b4e (2023-12-30; LibreOffice tr_TR 1.1.1)",
+      "files": [
+        {
+          "file": "tr_TR.dic",
+          "url": "https://raw.githubusercontent.com/tdd-ai/hunspell-tr/7302eca5f3652fe7ae3d3ec06c44697c97342b4e/tr_TR.dic",
+          "sha256": "48e5352c5770956b24f355265aef7649b25bcb4d933c0b254ea8b419c241f4bd"
+        },
+        {
+          "file": "tr_TR.aff",
+          "url": "https://raw.githubusercontent.com/tdd-ai/hunspell-tr/7302eca5f3652fe7ae3d3ec06c44697c97342b4e/tr_TR.aff",
+          "sha256": "a04a227b2ee45574000b876a1afa982e3436d49ebb97a7a796ddc5ec0cc8191b"
+        },
+        {
+          "file": "LICENSE",
+          "url": "https://raw.githubusercontent.com/tdd-ai/hunspell-tr/7302eca5f3652fe7ae3d3ec06c44697c97342b4e/LICENSE",
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        }
+      ],
+      "homepage": "https://github.com/tdd-ai/hunspell-tr",
+      "license": "MPL 2.0; see licenses/hunspell-tr-MPL-2.0.txt",
+      "licenseUrl": "https://www.mozilla.org/MPL/2.0/",
+      "use": "Spell-checked word forms: accepted guesses; every answer must also be a hunspell-tr word"
+    },
+    {
+      "id": "wiktionary-en-tr",
+      "name": "English Wiktionary, Turkish entries, extracted by wiktextract / kaikki.org",
+      "version": "enwiktionary dump, kaikki.org extract published 2026-10-30 (Last-Modified)",
+      "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz",
+      "file": "kaikki-Turkish.jsonl.gz",
+      "sha256": "ccaa8909f6f6ad3403d5891cbbd94799b56c67176d18967502f20baa29a6cb32",
+      "homepage": "https://en.wiktionary.org/",
+      "license": "CC BY-SA 4.0 (Wiktionary text is dual-licensed CC BY-SA 4.0 and GFDL; used here under CC BY-SA 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Second witness for answers (form-of, alternative-form and usage tags) and, in scripts/bilingual, English meanings of Turkish words"
+    },
+    {
+      "id": "wordfreq",
+      "name": "wordfreq 3.1.1 (Robyn Speer), Turkish small list",
+      "version": "3.1.1",
+      "url": "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl",
+      "file": "wordfreq-3.1.1-py3-none-any.whl",
+      "sha256": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473",
+      "member": "wordfreq/data/small_tr.msgpack.gz",
+      "homepage": "https://github.com/rspeer/wordfreq",
+      "license": "Data CC BY-SA 4.0 (code Apache 2.0); Turkish sources: Wikipedia, OPUS OpenSubtitles 2018, OSCAR web text, Twitter",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Build-time only: frequency ranks choose answers and confirm accepted forms; no frequency data is shipped"
+    },
+    {
+      "id": "ldnoobw-tr",
+      "name": "List of Dirty, Naughty, Obscene, and Otherwise Bad Words (tr)",
+      "version": "commit 5faf2ba42d7b1c0977169ec3611df25a3c08eb13",
+      "url": "https://raw.githubusercontent.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words/5faf2ba42d7b1c0977169ec3611df25a3c08eb13/tr",
+      "file": "ldnoobw-tr-5faf2ba.txt",
+      "sha256": "6c7ae03baee0f3fdc22eed169030567669005dad9a1923e0b571c4bd4f2f2ab5",
+      "homepage": "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words",
+      "license": "CC BY 4.0; see licenses/LDNOOBW-CC-BY-4.0.txt",
+      "licenseUrl": "https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words/blob/5faf2ba42d7b1c0977169ec3611df25a3c08eb13/LICENSE",
+      "use": "Build-time filter only: listed words and their forms are removed; the list is not shipped"
+    }
+  ]
+}

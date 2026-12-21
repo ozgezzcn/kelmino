@@ -1,0 +1,9 @@
+# Reviewed: the English Wiktionary translation group that belongs to the word's main
+# Open English WordNet definition, when the label shares no words with it. Format:
+#   word | exact sense label of the translation group
+# Only groups that exist in the source can be named (the build fails otherwise); no text is added.
+staff | employees of a business
+match | device to make fire
+# "-": no group belongs to the main definition; all stay word level ("Olası karşılıklar").
+# guild: OEWN "a formal association of people with similar interests"; esnaf is tradespeople.
+guild | -

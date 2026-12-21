@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+
+# Expo / Metro
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Generated native projects (Continuous Native Generation)
+/ios
+/android
+
+# Downloaded word-data sources (see scripts/*/sources.json; never shipped)
+.cache/
+scripts/*/report/
+*.gz
+*.jsonl
+*.xml.gz
+
+# Archives and review packages
+*.zip
+*.7z
+*.tar
+*.tgz
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test and E2E output
+coverage/
+e2e-results/
+test-results/
+playwright-report/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+*.pfx
+*.crt
+*.cer
+*.orig.*
+
+# Local databases (the app creates lexora.db on the device; none is shipped)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor and assistant settings
+.vscode/
+.idea/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cloudflare Wrangler local state
+.wrangler/

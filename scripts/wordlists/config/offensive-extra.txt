@@ -1,0 +1,11 @@
+# Slurs and vulgar words missing from LDNOOBW. Blocked as guesses and answers
+# (with regular inflections). Ambiguous everyday words belong in deny-answers.txt instead.
+dago
+dyke
+gook
+honky
+jap
+kraut
+piss
+spaz
+wop

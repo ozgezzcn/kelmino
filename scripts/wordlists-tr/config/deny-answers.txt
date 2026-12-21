@@ -1,0 +1,10 @@
+# Turkish words a reviewer removed from the answer pool (still accepted as guesses).
+# One or more words per line; '#' starts a comment. Reviewed for tr-1.
+# Sexual, vulgar or insulting words and slurs (still valid guesses unless also blocked as offensive)
+bok boklu kaka seks zina ahmak aptal ayyaş azgın dışkı enayi fetiş fuhuş herif penis porno salak sapık sperm sidik şişko idrar
+fahişe orgazm vajina özürlü ahmakça aptalca salakça seksüel lezbiyen salaklar salaklık sapıklık travesti biseksüel
+cinsel cinsellik pornografi
+# Drugs, violence and tragedy (never a game target)
+eroin esrar kokain kürtaj tecavüz intihar katliam soykırım ırkçılık terörist terörizm
+# Review: pejorative or unpleasant as a target (still valid guesses)
+yobaz sapkınlık sümük

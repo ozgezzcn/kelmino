@@ -1,0 +1,55 @@
+# Reviewed senses that WordNet tags with the usage domain "disparagement"/"derogation" but that are
+# plain, suitable definitions for a word game (e.g. rogue, thief, instructor). Senses with these tags
+# are blocked by default; only the word + sense pairs below are allowed (the same sense stays
+# blocked for any other word). Reviewed by hand for learn-1, re-reviewed for learn-2
+# (learn-2): every remaining line is the literal meaning of the word itself; senses that use a
+# word as an insult for a person (e.g. insect 10811668-n, "a person who has a nasty or unethical
+# character…") were removed and stay blocked.
+# Format: synset-id  word  definition
+01057333-s  smelly  offensively malodorous
+02162607-n  insect  small air-breathing arthropod
+02483486-n  gorilla  largest anthropoid ape; terrestrial and vegetarian; of forests of central west Africa
+02582052-s  goofy  ludicrous, foolish
+04846907-n  inequity  injustice by virtue of not conforming with rules or standards
+05722841-n  stench  a distinctive odor that is offensively unpleasant
+09657157-n  offender  a person who transgresses moral or civil law
+09840655-n  assailant  someone who attacks
+09856476-n  bandit  an armed thief who is (usually) a member of a band
+09900207-n  burglar  a thief who enters a building with intent to steal
+10029325-n  detractor  one who disparages or belittles the worth of something
+10047315-n  traitor  a person who says one thing and does another
+10123254-n  foreigner  a person who comes from a foreign country; someone who does not owe allegiance to your country
+10123690-n  foreigner  someone who is excluded from or is not a member of a group
+10139742-n  gangster  a criminal who is a member of gang
+10195138-n  hijacker  someone stops a vehicle and steals from it
+10195356-n  hijacker  someone who uses force to take over a vehicle (especially an airplane) in order to reach an alternative destination
+10215212-n  hypocrite  a person who professes beliefs and opinions that he or she does not hold in order to conceal his or her real feelings or motives
+10233322-n  intruder  someone who intrudes on the privacy or property of another without permission
+10233732-n  invader  someone who enters by force in order to conquer
+10276234-n  liar  a person who has lied or who lies repeatedly
+10293269-n  underdog  one at a disadvantage and expected to lose
+10436913-n  culprit  someone who perpetrates wrongdoing
+10554143-n  robber  a thief who steals from someone by threatening violence
+10556285-n  rogue  a deceitful and unreliable scoundrel
+10620486-n  sinner  a person who sins (without repenting)
+10634850-n  smuggler  someone who imports or exports without paying duties
+10636540-n  snob  a person regarded as arrogant and annoying
+10713754-n  instructor  a person whose occupation is teaching
+10727453-n  thief  a criminal who takes property belonging to someone else with the intention of keeping it or selling it
+10742614-n  traitor  someone who betrays their country by committing treason
+10761024-n  urchin  poor and often mischievous city child
+14418807-n  dementia  mental deterioration of organic or functional origin
+# learn-2: the same reviewed senses for answer words that share them, each reviewed for that word
+# (word + sense keying no longer lets one word's review apply to its synonyms).
+09840655-n  attacker  someone who attacks
+09840655-n  aggressor  someone who attacks
+10139742-n  mobster  a criminal who is a member of gang
+10713754-n  teacher  a person whose occupation is teaching
+10123690-n  outsider  someone who is excluded from or is not a member of a group
+10215212-n  phony  a person who professes beliefs and opinions that he or she does not hold in order to conceal his or her real feelings or motives
+05722841-n  reek  a distinctive odor that is offensively unpleasant
+05722841-n  stink  a distinctive odor that is offensively unpleasant
+01057333-s  foul  offensively malodorous
+01057333-s  funky  offensively malodorous
+02582052-s  silly  ludicrous, foolish
+02582052-s  wacky  ludicrous, foolish

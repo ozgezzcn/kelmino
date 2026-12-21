@@ -1,0 +1,13 @@
+// Cloudflare Workers static assets for the web build. No Worker script: every request is
+// served from dist/ (built by `npm run build:web`), and unknown paths fall back to index.html
+// so Expo Router can handle deep links and page reloads. Headers are in public/_headers.
+{
+  "name": "kelmino",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

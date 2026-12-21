@@ -1,0 +1,39 @@
+# Words that are never answers: sensitive topics, insults, crude words, and
+# words too obscure or technical for a general audience. Reviewed by hand.
+
+# Function words and interjections: valid guesses, poor targets.
+aha and but for gee hey his how huh its nay nor not our per she sic the thy ugh via who why you yup
+ahem alas also amid anew blah both each else from gosh heck here into jeez lest much nope okay onto oops
+such than that then they this thou thus unto upon what when whoa with your yeah
+kinda
+
+# Crude, insulting or belittling.
+bra bum pee pap sis crap damn dope dung fart hell jerk john scum slur thug wimp
+bigot booty dummy fatty idiot moron prick queer spank lousy louse
+abuser bloody bugger crotch filthy goddamn sleazy sucker madman maniac lunatic insane psycho
+psychopath psychotic retard stupid stupidity cripple handicap obesity obese hysterical buttock bosom groin
+
+# Violence, death, crime and weapons.
+gun kill maim slay stab bomb dead noose death abort abuse arson felon jihad
+assassin bloodshed bomber corpse coffin funeral genocide gunman gunfire gunpoint gunshot handgun homicide
+hostage kidnap kidnapper kidnapping killer lethal massacre molest murder murderer murderous mutilate
+onslaught shooter shootout shotgun slaughter strangle suffocate suicide suicidal terrorism terrorist
+terrorize torture abusive sadistic butcher carcass graveyard
+
+# Drugs and alcohol.
+coke drug booze opium vodka cocaine heroin marijuana morphine narcotic overdose steroid ecstasy addict
+addiction addictive junkie liquor whiskey bourbon tequila cocktail hangover alcoholic alcoholism drunken brandy
+
+# Sexual or intimate.
+babe lust pimp sperm naked condom genital vaginal virgin virginity mistress brothel prostitute seduce
+seduction seductive sensual lingerie cleavage stripper underwear infidelity adultery pervert perverse
+obscene obscenity bisexual homosexual lesbian sexism sexist consensual
+
+# Medical topics unsuitable as a puzzle answer.
+cyst bowel fetal fetus urine vomit tumor polio cancer diarrhea menstrual urinary hepatitis
+
+# Religion, ethnicity, politics: kept as guesses, avoided as answers.
+god pope imam bible gypsy welsh roman trump oriental ghetto racial racism racist slave slavery enslave
+apartheid segregate atheist catholic crusade crusader fascism fascist communism communist socialism
+socialist capitalism capitalist democrat democratic republican liberal liberalism politic political
+politician politicize refugee immigrant deport illegal depression depressive trauma traumatic traumatize

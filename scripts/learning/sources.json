@@ -1,0 +1,28 @@
+{
+  "learningVersion": "learn-2",
+  "source": {
+    "id": "oewn",
+    "name": "Open English WordNet",
+    "version": "2026",
+    "release": "2026-edition (GitHub release, 11 Dec 2026)",
+    "url": "https://github.com/globalwordnet/english-wordnet/releases/download/2026-edition/english-wordnet-2026.xml.gz",
+    "file": "english-wordnet-2026.xml.gz",
+    "sha256": "4be64823834af267cb311995bcd46fca7a64f1c7d5b5f21c3fd747f78b861c5c",
+    "homepage": "https://en-word.net/",
+    "license": "CC BY 4.0 (Open English WordNet team) + WordNet License (Princeton WordNet, the underlying data)",
+    "licenseUrl": "https://github.com/globalwordnet/english-wordnet/blob/2026-edition/LICENSE.md",
+    "licenseFiles": [
+      {
+        "file": "OEWN-LICENSE.md",
+        "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/2026-edition/LICENSE.md",
+        "sha256": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb"
+      },
+      {
+        "file": "WNDB_License.txt",
+        "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/2026-edition/WNDB_License.txt",
+        "sha256": "88104f5168235f4d74eda694e9970a30554fa517acfc2b223cc213436c0375c7"
+      }
+    ],
+    "use": "Definitions, parts of speech and synset-specific example sentences for the game's answer words only. Pronunciations in the source are not used (their provenance is not documented)."
+  }
+}

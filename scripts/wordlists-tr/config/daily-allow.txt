@@ -1,0 +1,5 @@
+# Reviewed 5-letter words that are also a name or an inflected form but are first of all
+# common words; they may be daily words. One or more words per line; '#' starts a comment.
+deniz güneş
+tanım yazım sayım dolum gözde talip simge dilek nehir kilim beste sedef testi martı imdat çevik yalın ziyan sitem payda
+ejder milim rakım ölçer boran

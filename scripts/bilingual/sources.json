@@ -1,0 +1,47 @@
+{
+  "version": "bi-1",
+  "rules": {
+    "scope": "Answer words only: the EN answer list (wordlists.json) and the TR answer list (wordlists-tr.json). Daily words are a subset.",
+    "turkishDefinitions": "Vikisözlük senses of the Turkish headword (lower-case entry), part of speech noun/verb/adjective/adverb/numeral/…; at most 3; plain senses first, figurative next, topic-labelled (technical) last; dropped: form-of, alternative, obsolete, archaic, dated, dialectal, rare, pejorative, offensive, vulgar, slang, abbreviation senses, Turkish qualifiers (argo, kaba, hakaret, eskimiş, halk ağzı…), pointer glosses (\"X sözcüğünün … çekimi\"), insults/sexist wording, self-references, markup, broken Unicode, empty or over-long text, and text that is not Turkish (half or more of its words must be Turkish words; English function words must not dominate).",
+    "englishMeaningsOfTurkishWords": "English Wiktionary senses of the Turkish entry, same exclusions, text must be English; the example is kept only as a source pair (Turkish sentence + its English translation from the same sense).",
+    "turkishEquivalentsOfEnglishWords": "English Wiktionary translation tables (Turkish items), grouped by the table's sense label; each item a clean Turkish word or phrase (≤ 3 words, all in the Turkish lexicon), no tagged (obsolete, dialectal…) items. Vikisözlük Turkish explanations of the English headword are used only when English Wiktionary has no Turkish translations.",
+    "alignment": "EN word: a translation group is sense-aligned with the main Open English WordNet definition when it has the same part of speech and its sense label shares content words with the definition. TR word: the Vikisözlük translations for the main Turkish definition (same part of speech; a sense label sharing words with it, or no label on a one-sense word) are sense-aligned; an English Wiktionary sense whose head word is one of them is shown with its example pair. Everything else is word level and shown apart from the definition. No translation is ever reversed into the other direction.",
+    "examples": "Never generated. A translated example is shown only when a source gives the sentence and its translation together, in the sense the card shows.",
+    "lexicon": "Turkish lexicon for the language check: Vikisözlük Turkish headwords and inflection-table forms, English Wiktionary Turkish headwords, and the Turkish accepted-guess list."
+  },
+  "sources": [
+    {
+      "id": "wiktionary-tr",
+      "name": "Turkish Wiktionary (Vikisözlük), extracted by wiktextract / kaikki.org",
+      "url": "https://kaikki.org/dictionary/downloads/tr/tr-extract.jsonl.gz",
+      "version": "trwiktionary dump 2026-10-01, extracted 2026-10-30",
+      "cache": ".cache/wordlists-tr/tr-extract.jsonl.gz",
+      "sha256": "09bc9e87b010dcee5e22c48ae1f8379cef3e4fefaefbb7c8e5453b8c0ea88f6d",
+      "license": "CC BY-SA 4.0 (Wiktionary text is dual-licensed CC BY-SA 4.0 and GFDL; used under CC BY-SA 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Turkish definitions and examples of Turkish words; Turkish explanations of English words; tr→en translation tables"
+    },
+    {
+      "id": "wiktionary-en-tr",
+      "name": "English Wiktionary, Turkish entries, extracted by wiktextract / kaikki.org",
+      "url": "https://kaikki.org/dictionary/Turkish/kaikki.org-dictionary-Turkish.jsonl.gz",
+      "version": "kaikki.org extract, Last-Modified 2026-10-30",
+      "cache": ".cache/wordlists-tr/kaikki-Turkish.jsonl.gz",
+      "sha256": "ccaa8909f6f6ad3403d5891cbbd94799b56c67176d18967502f20baa29a6cb32",
+      "license": "CC BY-SA 4.0 (Wiktionary text is dual-licensed CC BY-SA 4.0 and GFDL; used under CC BY-SA 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "English meanings of Turkish words, with Turkish example sentences and their English translations"
+    },
+    {
+      "id": "wiktionary-en",
+      "name": "English Wiktionary, English entries, extracted by wiktextract / kaikki.org",
+      "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl.gz",
+      "version": "kaikki.org extract, Last-Modified 2026-10-30",
+      "cache": ".cache/learning-bi/kaikki-English.jsonl.gz",
+      "sha256": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "license": "CC BY-SA 4.0 (Wiktionary text is dual-licensed CC BY-SA 4.0 and GFDL; used under CC BY-SA 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "use": "Turkish translation tables of English words (en→tr equivalents, grouped by sense)"
+    }
+  ]
+}

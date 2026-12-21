@@ -1,0 +1,13 @@
+# Reviewed replacements of future Turkish daily words (2026-12-17).
+# Days up to "after" have been published (playable) and never change; the build refuses them.
+# "<day> <word>": the word on that day is replaced by the most frequent unused answer of the
+# same length that passes the daily rules (scripts/wordlists-tr/core.js replaceScheduled).
+after 351
+# latin: a proper adjective (Latin), lowercase only in an obscure wedding custom sense
+507 latin
+# aşmış: participle of aşmak (inflected form)
+695 aşmış
+# onsuz: pronoun "o" + -suz, a productive derived form, not a dictionary headword
+1520 onsuz
+# çizer: aorist of çizmek (inflected form); no definition in any source
+1838 çizer

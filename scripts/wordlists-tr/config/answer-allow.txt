@@ -1,0 +1,12 @@
+# Reviewed words that are also a name or an inflected form but are first of all common words.
+# They stay answers (and daily candidates) although their only sense is shared with the other reading.
+# Reviewed from the homograph-single-sense report of tr-1 (all lengths read in full):
+tanım yazım sayım dolum gözde talip simge dilek nehir kilim beste sedef testi martı imdat çevik yalın ziyan sitem payda
+ejder milim rakım ölçer boran
+hasret şefkat berrak bitkin saygın seçmen talebe hadise evliya mehtap nergis
+deneyim doktora nezaket fazilet yasemin görünüm
+danışman
+şampiyona
+# Nouns the verb-form check reads as a participle or aorist of a verb (bileş-en,
+# çağla-yan, din-ar) and that English Wiktionary has no entry for; reviewed one by one.
+bileşen çağlayan dinar tatar yuan arter basen siyer yaren seren tartar göçer

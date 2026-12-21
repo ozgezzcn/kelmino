@@ -1,0 +1,19 @@
+# Reviewed main-sense choices (learn-2). By default the main sense is WordNet's first
+# sense of the part of speech with the most senses; for these words that picks a rarer use.
+# The listed sense must be one of the word's own usable OEWN senses (the build fails otherwise);
+# it only moves first. Definitions stay WordNet's own wording.
+# Format: synset-id  word  definition
+07863174-n  cream  the part of milk containing the butterfat
+02400435-a  intangible  incapable of being perceived by the senses especially the sense of touch
+# Review: tree/aisle led with a rare sense (tree: force up a tree; aisle: passage in a cave)
+13124818-n  tree  a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown; includes both gymnosperms and angiosperms
+02696719-n  aisle  passageway between seating areas as in an auditorium or passenger vehicle or between areas of shelves of goods as in stores
+00017402-n  plant  (botany) a living organism lacking the power of locomotion
+# Content scan: a specialist (law/music/military/biology) first sense where a plain one exists
+10409097-n  owner  a person who owns something
+02068286-v  swoop  move down on as if in an attack
+07312429-n  mutation  a change or alteration in form or qualities
+00794782-a  dominant  exercising influence or control
+02530275-a  voluntary  of your own free will or design; done by choice; not forced or compelled
+07196018-n  dissent  a difference of opinion
+13285587-n  heirloom  something that has been in a family for generations

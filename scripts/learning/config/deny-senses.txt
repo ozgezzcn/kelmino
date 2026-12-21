@@ -1,0 +1,5 @@
+# OEWN synset ids that are never shown, one per line with a reason.
+# WordNet does not label every insulting or misleading sense; these were found by review.
+09851816-n  baggage: "a worthless or immoral woman" (insult)
+09919605-n  cat: "a spiteful woman gossip" (insult)
+10169387-n  screw: slang for a prison guard, unlabelled in the source

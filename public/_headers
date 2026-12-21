@@ -1,0 +1,15 @@
+# Cloudflare Workers static assets: response headers for the web build (expo export → dist/).
+# expo-sqlite runs SQLite (WebAssembly) in a worker with SharedArrayBuffer, which needs
+# cross-origin isolation. Nothing is loaded from another origin, so require-corp is safe.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Content-hashed bundles and assets never change under the same name.
+/_expo/static/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

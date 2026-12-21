@@ -1,0 +1,3 @@
+# Extra offensive Turkish words (build-time filter, never shipped), in addition to LDNOOBW tr.
+# Slurs that must not even be accepted as guesses (reviewed for tr-1).
+ibne pezevenk puşt kahpe gavur zenci

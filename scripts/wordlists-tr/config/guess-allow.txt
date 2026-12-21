@@ -1,0 +1,3 @@
+# Ordinary words that the offensive prefix filter catches by accident; allowed as guesses and answers.
+# götür- "to take" (götürmek, götürü) is not a form of the listed götü.
+götür*

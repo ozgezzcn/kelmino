@@ -1,0 +1,7 @@
+# Answer words that Open English WordNet lists only as an inflected form of another lemma
+# (<Form writtenForm="…"> inside the lemma's entry). The listed senses of that lemma are used,
+# with WordNet's own wording; the build fails if WordNet does not declare the form.
+# Reviewed for learn-2. REHAB is not in OEWN 2026 at all (neither as a lemma nor as a
+# form), so it keeps the "no definition" fallback: no definition is invented.
+# Format: word  lemma  synset-id[,synset-id]
+media  medium  06272239-n,06264799-n

@@ -1,0 +1,22 @@
+# Reviewed main senses of Turkish words: "word part-of-speech" moves Vikisözlük's
+# first plain sense of that part of speech to the front, when Vikisözlük leads with a rare or
+# specialised sense. Only senses already in the data are reordered; no text is written here.
+# An optional third part picks the sense of that part of speech whose text starts with it.
+# Candidates for review are listed in scripts/bilingual/report/samples.json (mainSenseCandidates).
+yedek adjective
+acemi adjective
+anlık adjective
+bozuk adjective
+doğru adjective
+düşük adjective
+esmer adjective
+güzel adjective
+karma adjective
+nefis adjective
+sakar adjective
+tatlı adjective
+gözde adjective
+deli adjective akli dengesi
+# Daily conflicts review: kıyak leads with the dated "kıyıcı, zalim"; gotik with "Barbarca"
+kıyak adjective Benzerlerinden üstün
+gotik adjective Gotlarla ilgili

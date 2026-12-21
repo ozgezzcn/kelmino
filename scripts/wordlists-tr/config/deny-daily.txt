@@ -1,0 +1,27 @@
+# Turkish answers kept for practice but not used as daily words (too hard or too odd for everyone on the same day).
+# Every 5-letter daily candidate of tr-1 was reviewed (1173 words); these stay practice answers only.
+# Function words, pronoun case forms, postpositions and conjunctions
+ondan onlar orada orası oraya öbürü ötürü kaçta bizce bence üzere kendi şöyle böyle bunca niçin sonra şimdi zaten
+ancak belki gerçi şayet sanki acaba keşke falan denli şayan
+# Participles and verb forms that read as verbs rather than words
+çalan çıkan dolan düşen geçen giren kesen kokan konan satan seven süren varan yiyen biten bölen döven kızan sürün
+# Rare, archaic, variant or only used inside a phrase
+akman bazan gayri gayrı helak ihvan iflah kamer revan sarpa teala tefek veriş yaşça sahih kulun peder hatim ruhen
+monte ayırt lanse apart bazlı birli atari light pound porto ruble defin kerem hızır hazar polat
+# Religious practice and doctrine (kept neutral for a shared daily)
+haham ulema mesih hutbe fıkıh fetva vahiy hadis zikir tavaf kıble secde yatsı sahur müftü namaz haram helal günah
+sevap iftar tövbe iblis pagan ilahi mason
+# Politics
+dinci sağcı solcu
+# Illness, death, violence and insults (fine for practice, not for everyone's daily)
+terör infaz ceset katil mezar tabut matem vefat tümör verem ishal kusma sümük salya ülser otizm anemi dayak küfür
+aptal ırkçı taciz sakat
+# Second full review (1611 candidates after the homograph rules): names, places and case forms
+adına akbaş akçıl akkuş aksam aktaş aydın bahri baran bilen bilir bunda burcu buğra cinsi dalan devri doğan duran
+düzce elden erbaş erden ermiş giray gökçe gönen gürel hakan harcı ilhan ismet kabil keleş kemal kerim keşan kırca
+koçak manas maraş murat mümin nazım niyaz osman öncel recep resul seren sever sevim siyer sudan takıl takva tapan tokyo
+tolga ucuna urban yanın yasin yayan zahir şerif şekli üzeri hadım
+# Verb forms and conjunctions
+geldi gitti verdi bastı gelen giden gören kalan kıran yüzer düşer düşün topla hatta değiş
+# Religious or sensitive
+cihat incil kuran tanrı şehit
