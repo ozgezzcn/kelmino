@@ -7,7 +7,7 @@
 
 Kelmino is an offline-first word puzzle and vocabulary learning app built with React Native, Expo and TypeScript. Play a daily word in English or Turkish, practise at three difficulty levels with optional hints, and keep every word you solve as a learning card for later review.
 
-**[Live demo](https://kelmino.kesfiyat.workers.dev)** · runs in the browser, no account needed. Progress is stored in your browser.
+**[Live demo](https://kelmino.ozgenurozcan.com)** · runs in the browser, no account needed. Progress is stored in your browser.
 
 ## What it does
 
